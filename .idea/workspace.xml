@@ -3,7 +3,6 @@
   <component name="ChangeListManager">
     <list default="true" id="c893c7d3-3e54-41c1-a1df-a929213e4fa5" name="Default Changelist" comment="">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/tests/test_sample.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_sample.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -53,7 +52,14 @@
       <option name="project" value="LOCAL" />
       <updated>1755609058399</updated>
     </task>
-    <option name="localTasksCounter" value="2" />
+    <task id="LOCAL-00002" summary="测试">
+      <created>1755609922630</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1755609922630</updated>
+    </task>
+    <option name="localTasksCounter" value="3" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -68,18 +74,18 @@
       <screen x="0" y="0" width="1536" height="816" />
     </state>
     <state x="361" y="67" key="#Notifications/0.0.1536.816@0.0.1536.816" timestamp="1755604243491" />
-    <state x="372" y="3" key="CommitChangelistDialog2" timestamp="1755609055736">
+    <state x="372" y="3" key="CommitChangelistDialog2" timestamp="1755609920080">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
-    <state x="372" y="3" key="CommitChangelistDialog2/0.0.1536.816@0.0.1536.816" timestamp="1755609055736" />
+    <state x="372" y="3" key="CommitChangelistDialog2/0.0.1536.816@0.0.1536.816" timestamp="1755609920080" />
     <state x="549" y="163" key="FileChooserDialogImpl" timestamp="1755597982515">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
     <state x="549" y="163" key="FileChooserDialogImpl/0.0.1536.816@0.0.1536.816" timestamp="1755597982515" />
-    <state x="270" y="50" key="SettingsEditor" timestamp="1755597986567">
+    <state x="270" y="50" key="SettingsEditor" timestamp="1755610218173">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
-    <state x="270" y="50" key="SettingsEditor/0.0.1536.816@0.0.1536.816" timestamp="1755597986567" />
+    <state x="270" y="50" key="SettingsEditor/0.0.1536.816@0.0.1536.816" timestamp="1755610218173" />
     <state x="562" y="325" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2" timestamp="1755604231626">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
