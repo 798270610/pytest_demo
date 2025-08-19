@@ -9,7 +9,7 @@ class TestMath:
         """测试1+1是否等于2"""
         assert 1 + 1 == 2
 
-    @allure.story("成功测试")
+    @allure.story("失败测试")
     def test_failure(self):
         """222"""
-        assert 6 == 6
+        assert 6 == 5
