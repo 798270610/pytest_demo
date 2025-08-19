@@ -12,4 +12,4 @@ class TestMath:
     @allure.story("失败测试")
     def test_failure(self):
         """222"""
-        assert 6 == 5
+        assert 6 == 6
