@@ -29,6 +29,7 @@ allure-report/
 # IDE
 .idea/
 .vscode/
+
 *.swp
 *.swo
 

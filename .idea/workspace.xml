@@ -1,8 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="c893c7d3-3e54-41c1-a1df-a929213e4fa5" name="Default Changelist" comment="测试">
+    <list default="true" id="c893c7d3-3e54-41c1-a1df-a929213e4fa5" name="Default Changelist" comment="">
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/test_sample.py" beforeDir="false" afterPath="$PROJECT_DIR$/tests/test_sample.py" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -38,7 +40,37 @@
   <component name="PropertiesComponent">
     <property name="RunOnceActivity.ShowReadmeOnStart" value="true" />
     <property name="WebServerToolWindowFactoryState" value="false" />
+    <property name="last_opened_file_path" value="D:/个人文件/code/QA工具代码/check_test" />
     <property name="settings.editor.selected.configurable" value="vcs.Git" />
+  </component>
+  <component name="RunManager">
+    <configuration name="test_sample" type="PythonConfigurationType" factoryName="Python" temporary="true" nameIsGenerated="true">
+      <module name="pytest_demo" />
+      <option name="INTERPRETER_OPTIONS" value="" />
+      <option name="PARENT_ENVS" value="true" />
+      <envs>
+        <env name="PYTHONUNBUFFERED" value="1" />
+      </envs>
+      <option name="SDK_HOME" value="" />
+      <option name="WORKING_DIRECTORY" value="$PROJECT_DIR$/tests" />
+      <option name="IS_MODULE_SDK" value="true" />
+      <option name="ADD_CONTENT_ROOTS" value="true" />
+      <option name="ADD_SOURCE_ROOTS" value="true" />
+      <EXTENSION ID="PythonCoverageRunConfigurationExtension" runner="coverage.py" />
+      <option name="SCRIPT_NAME" value="$PROJECT_DIR$/tests/test_sample.py" />
+      <option name="PARAMETERS" value="" />
+      <option name="SHOW_COMMAND_LINE" value="false" />
+      <option name="EMULATE_TERMINAL" value="false" />
+      <option name="MODULE_MODE" value="false" />
+      <option name="REDIRECT_INPUT" value="false" />
+      <option name="INPUT_FILE" value="" />
+      <method v="2" />
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="Python.test_sample" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SvnConfiguration">
     <configuration />
@@ -52,6 +84,7 @@
       <updated>1755576656336</updated>
       <workItem from="1755576657494" duration="3036000" />
       <workItem from="1755603890471" duration="1314000" />
+      <workItem from="1755658255864" duration="1329000" />
     </task>
     <task id="LOCAL-00001" summary="测试">
       <created>1755609058399</created>
@@ -81,7 +114,14 @@
       <option name="project" value="LOCAL" />
       <updated>1755620799864</updated>
     </task>
-    <option name="localTasksCounter" value="5" />
+    <task id="LOCAL-00005" summary="测试2">
+      <created>1755621389149</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1755621389149</updated>
+    </task>
+    <option name="localTasksCounter" value="6" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -90,21 +130,38 @@
   <component name="VcsManagerConfiguration">
     <MESSAGE value="测试" />
     <MESSAGE value="测试1" />
-    <option name="LAST_COMMIT_MESSAGE" value="测试1" />
+    <MESSAGE value="测试2" />
+    <option name="LAST_COMMIT_MESSAGE" value="测试2" />
   </component>
   <component name="WindowStateProjectService">
     <state x="361" y="67" key="#Notifications" timestamp="1755604243491">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
     <state x="361" y="67" key="#Notifications/0.0.1536.816@0.0.1536.816" timestamp="1755604243491" />
-    <state x="273" y="6" width="1052" height="810" key="CommitChangelistDialog2" timestamp="1755620797135">
+    <state x="273" y="6" width="1052" height="810" key="CommitChangelistDialog2" timestamp="1755621386147">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
-    <state x="273" y="6" width="1052" height="810" key="CommitChangelistDialog2/0.0.1536.816@0.0.1536.816" timestamp="1755620797135" />
-    <state x="549" y="163" key="FileChooserDialogImpl" timestamp="1755597982515">
+    <state x="273" y="6" width="1052" height="810" key="CommitChangelistDialog2/0.0.1536.816@0.0.1536.816" timestamp="1755621386147" />
+    <state x="549" y="163" key="FileChooserDialogImpl" timestamp="1755658297046">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
-    <state x="549" y="163" key="FileChooserDialogImpl/0.0.1536.816@0.0.1536.816" timestamp="1755597982515" />
+    <state x="549" y="163" key="FileChooserDialogImpl/0.0.1536.816@0.0.1536.816" timestamp="1755658297046" />
+    <state width="746" height="208" key="GridCell.Tab.0.bottom" timestamp="1755658947621">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="746" height="208" key="GridCell.Tab.0.bottom/0.0.1536.816@0.0.1536.816" timestamp="1755658947621" />
+    <state width="746" height="208" key="GridCell.Tab.0.center" timestamp="1755658947621">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="746" height="208" key="GridCell.Tab.0.center/0.0.1536.816@0.0.1536.816" timestamp="1755658947621" />
+    <state width="746" height="208" key="GridCell.Tab.0.left" timestamp="1755658947619">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="746" height="208" key="GridCell.Tab.0.left/0.0.1536.816@0.0.1536.816" timestamp="1755658947619" />
+    <state width="746" height="208" key="GridCell.Tab.0.right" timestamp="1755658947621">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state width="746" height="208" key="GridCell.Tab.0.right/0.0.1536.816@0.0.1536.816" timestamp="1755658947621" />
     <state x="270" y="50" key="SettingsEditor" timestamp="1755616781139">
       <screen x="0" y="0" width="1536" height="816" />
     </state>
@@ -117,5 +174,12 @@
       <screen x="0" y="0" width="1536" height="816" />
     </state>
     <state x="562" y="325" key="com.intellij.openapi.vcs.update.UpdateOrStatusOptionsDialogupdate-v2/0.0.1536.816@0.0.1536.816" timestamp="1755620705004" />
+    <state x="431" y="137" width="672" height="678" key="search.everywhere.popup" timestamp="1755658888671">
+      <screen x="0" y="0" width="1536" height="816" />
+    </state>
+    <state x="431" y="137" width="672" height="678" key="search.everywhere.popup/0.0.1536.816@0.0.1536.816" timestamp="1755658888671" />
+  </component>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/pytest_demo$test_sample.coverage" NAME="test_sample Coverage Results" MODIFIED="1755658947606" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="coverage.py" COVERAGE_BY_TEST_ENABLED="true" COVERAGE_TRACING_ENABLED="false" WORKING_DIRECTORY="$PROJECT_DIR$/tests" />
   </component>
 </project>
